@@ -1,5 +1,5 @@
 """
-Coding Agent Tutorial — Merged Version
+Coding Agent Tutorial 
 =======================================
 
 A teaching-first agent that evolves through three steps:
@@ -12,7 +12,7 @@ Each step is a standalone function you can demo independently.
 Run:
     pip install openai
     export FRIENDLI_API_KEY="your-key-here"
-    python agent_merged.py
+    python agent.py
 """
 
 import json
